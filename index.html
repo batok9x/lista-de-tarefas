@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>📝 Lista de Tarefas</h1>
+
+    <form id="form-tarefa" class="form">
+      <input id="input-tarefa" type="text" placeholder="O que você precisa fazer?" autocomplete="off" required>
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <div class="filtros">
+      <button class="filtro ativo" data-filtro="todas">Todas</button>
+      <button class="filtro" data-filtro="pendentes">Pendentes</button>
+      <button class="filtro" data-filtro="concluidas">Concluídas</button>
+    </div>
+
+    <ul id="lista" class="lista"></ul>
+
+    <footer class="rodape">
+      <span id="contador">0 tarefas pendentes</span>
+      <button id="limpar">Limpar concluídas</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

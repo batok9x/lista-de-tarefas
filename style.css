@@ -1,0 +1,101 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 16px;
+}
+
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 { font-size: 1.6rem; margin-bottom: 20px; color: #333; }
+
+.form { display: flex; gap: 8px; }
+
+.form input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 2px solid #e2e2e2;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form input:focus { border-color: #667eea; }
+
+.form button {
+  padding: 0 18px;
+  border: none;
+  border-radius: 10px;
+  background: #667eea;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.form button:hover { background: #5568d3; }
+
+.filtros { display: flex; gap: 8px; margin: 20px 0 12px; }
+
+.filtro {
+  border: none;
+  background: #f1f1f5;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #555;
+}
+.filtro.ativo { background: #667eea; color: #fff; }
+
+.lista { list-style: none; }
+
+.tarefa {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #f0f0f0;
+  animation: entrar 0.2s ease;
+}
+
+@keyframes entrar {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+
+.tarefa input[type="checkbox"] { width: 18px; height: 18px; accent-color: #667eea; cursor: pointer; }
+.tarefa span { flex: 1; color: #333; word-break: break-word; }
+.tarefa.concluida span { text-decoration: line-through; color: #aaa; }
+
+.tarefa .remover {
+  border: none;
+  background: none;
+  color: #ccc;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.tarefa .remover:hover { color: #e74c3c; }
+
+.vazio { text-align: center; color: #aaa; padding: 24px 0; }
+
+.rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #888;
+}
+.rodape button { border: none; background: none; color: #888; cursor: pointer; }
+.rodape button:hover { color: #e74c3c; }
